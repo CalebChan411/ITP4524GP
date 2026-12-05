@@ -127,6 +127,8 @@ These are teaching examples, separate from the measured CSV results.
 The 20-slide presentation uses the supplied Gaming Design Portfolio template.
 It targets 15-20 minutes (scheduled core 18:15, including a short demo).
 Suggested speakers A/B/C/D cover slides 1-5 / 6-10 / 11-15 / 16-20 respectively.
+GameLens_English_Presentation_Scripts.zip contains four separate English Word
+scripts, one for each speaker, with timings, slide cues and backup Q&A.
 presentation_script.docx uses short sentences and common English for speaking.
 presentation_notes.txt contains the same core talk, visual cues and extra help.
 The PowerPoint has no embedded speaker notes or speaker/source footer labels.
