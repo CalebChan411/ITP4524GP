@@ -133,6 +133,7 @@ The top level of rehearsal_guides contains the four illustrated rehearsal guides
 For the latest slide-by-slide set, open rehearsal_guides/ppt_aligned. Each Part
 contains one Chinese PPT analysis and one revised English script. Download
 GameLens_PPT_Aligned_Word_Pack.zip there for all eight Word files.
+Part_2 also contains Part_2_One_Page_Script.docx for rehearsal.
 presentation_script.docx uses short sentences and common English for speaking.
 presentation_notes.txt contains the same core talk, visual cues and extra help.
 The PowerPoint has no embedded speaker notes or speaker/source footer labels.
