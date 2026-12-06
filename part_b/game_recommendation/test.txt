@@ -129,9 +129,10 @@ It targets 15-20 minutes (scheduled core 18:15, including a short demo).
 Suggested speakers A/B/C/D cover slides 1-5 / 6-10 / 11-15 / 16-20 respectively.
 GameLens_English_Presentation_Scripts.zip contains four separate English Word
 scripts, one for each speaker, with timings, slide cues and backup Q&A.
-The rehearsal_guides folder contains four illustrated Word guides. Each pairs
-five original slides with Chinese explanations, English script excerpts and
-rehearsal questions.
+The top level of rehearsal_guides contains the four illustrated rehearsal guides.
+For the latest slide-by-slide set, open rehearsal_guides/ppt_aligned. Each Part
+contains one Chinese PPT analysis and one revised English script. Download
+GameLens_PPT_Aligned_Word_Pack.zip there for all eight Word files.
 presentation_script.docx uses short sentences and common English for speaking.
 presentation_notes.txt contains the same core talk, visual cues and extra help.
 The PowerPoint has no embedded speaker notes or speaker/source footer labels.
